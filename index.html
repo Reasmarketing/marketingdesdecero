@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reas Marketing | Tu Primera Escuela Digital</title>
+    <meta name="description" content="Aprende Marketing Digital desde cero absoluto. Clases en vivo de TikTok, Meta, Canva y más.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fuentes Google: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Iconos Phosphor -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        school: {
+                            bg: '#0f172a',
+                            card: '#1e293b',
+                            primary: '#8b5cf6',
+                            secondary: '#ec4899',
+                            accent: '#22d3ee',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; overflow-x: hidden; }
+        .text-gradient-fun {
+            background: linear-gradient(to right, #8b5cf6, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .app-card {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            transition: all 0.3s ease;
+        }
+        .app-card:hover {
+            transform: translateY(-8px);
+            border-color: #8b5cf6;
+            box-shadow: 0 10px 40px -10px rgba(139, 92, 246, 0.3);
+        }
+        .btn-action {
+            background: linear-gradient(135deg, #8b5cf6, #ec4899);
+            transition: transform 0.2s;
+        }
+        .btn-action:hover { transform: scale(1.05); box-shadow: 0 0 20px rgba(236, 72, 153, 0.5); }
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        @keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
+        .floating-icon { animation: float 6s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-20px); } }
+    </style>
+</head>
+<body class="antialiased selection:bg-school-secondary selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-[#0f172a]/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                <div class="w-10 h-10 bg-gradient-to-br from-school-primary to-school-secondary rounded-xl flex items-center justify-center text-white text-xl font-bold shadow-lg">R</div>
+                <span class="font-bold text-2xl tracking-tight text-white">REAS<span class="text-school-secondary">.School</span></span>
+            </div>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#inicio" class="text-sm font-medium hover:text-school-secondary transition-colors">Inicio</a>
+                <a href="#herramientas" class="text-sm font-medium hover:text-school-secondary transition-colors">¿Qué aprenderé?</a>
+                <a href="#cursos" class="text-sm font-medium hover:text-school-secondary transition-colors">Cursos Grupales</a>
+                <a href="https://wa.me/525639486727" target="_blank" class="px-6 py-2.5 rounded-full bg-white text-school-bg font-bold text-sm hover:bg-gray-100 transition-all shadow-glow">
+                    Inscribirme Ahora
+                </a>
+            </div>
+            <button onclick="toggleMobileMenu()" class="md:hidden text-2xl text-white"><i class="ph ph-list"></i></button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-school-card border-b border-white/10 p-4 absolute w-full z-50">
+            <a href="#inicio" class="block py-3 text-white font-medium">Inicio</a>
+            <a href="#herramientas" class="block py-3 text-white font-medium">Herramientas</a>
+            <a href="#cursos" class="block py-3 text-white font-medium">Cursos</a>
+            <a href="https://wa.me/525639486727" class="block py-3 text-school-secondary font-bold">¡Empezar ahora!</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="inicio" class="relative pt-32 pb-20 lg:pt-48 overflow-hidden">
+        <div class="absolute top-20 right-0 w-[500px] h-[500px] bg-school-primary/20 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10 text-center fade-in-up">
+            <span class="inline-block py-1 px-4 rounded-full bg-white/10 border border-white/20 text-school-accent text-sm font-semibold mb-6">🎓 Marketing para "No Tecnológicos"</span>
+            <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-8">¿No sabes nada de marketing?<br><span class="text-gradient-fun">¡Perfecto! Aquí empiezas.</span></h1>
+            <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto leading-relaxed">Te enseñamos a usar las redes para vender, explicándote paso a paso, con paciencia y desde cero absoluto.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#cursos" class="btn-action px-8 py-4 rounded-full text-white font-bold text-lg shadow-lg flex items-center justify-center gap-2">Ver Clases en Vivo</a>
+                <a href="#herramientas" class="px-8 py-4 rounded-full border border-white/20 text-white font-semibold hover:bg-white/5 transition-all">¿Qué apps usamos?</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Herramientas -->
+    <section id="herramientas" class="py-24 bg-[#0b1120]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Tu Kit de Supervivencia Digital</h2>
+                <p class="text-gray-400">Dominarás estas 5 herramientas esenciales sin volverte loco.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="app-card p-8">
+                    <div class="w-14 h-14 bg-blue-500/20 rounded-2xl flex items-center justify-center text-blue-400 mb-6"><i class="ph ph-meta-logo text-3xl"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Meta Ads</h3>
+                    <p class="text-gray-400 text-sm">Aprende a poner anuncios que sí venden en Facebook e Instagram sin perder dinero.</p>
+                </div>
+                <div class="app-card p-8">
+                    <div class="w-14 h-14 bg-pink-500/20 rounded-2xl flex items-center justify-center text-pink-400 mb-6"><i class="ph ph-video text-3xl"></i></div>
+                    <h3 class="text-xl font-bold mb-3">TikTok + CapCut</h3>
+                    <p class="text-gray-400 text-sm">Edita videos increíbles en tu celular y entiende el algoritmo para que te vean más.</p>
+                </div>
+                <div class="app-card p-8">
+                    <div class="w-14 h-14 bg-green-500/20 rounded-2xl flex items-center justify-center text-green-400 mb-6"><i class="ph ph-whatsapp-logo text-3xl"></i></div>
+                    <h3 class="text-xl font-bold mb-3">WhatsApp Business</h3>
+                    <p class="text-gray-400 text-sm">Configura respuestas automáticas y catálogos para vender mientras descansas.</p>
+                </div>
+                <div class="app-card p-8 lg:col-span-3 bg-gradient-to-r from-school-card to-[#231f45]">
+                    <div class="flex flex-col md:flex-row items-center gap-8">
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold mb-4 flex items-center gap-3"><i class="ph ph-paint-brush-broad text-cyan-400"></i> Diseño Fácil con Canva</h3>
+                            <p class="text-gray-400 leading-relaxed">"Yo no soy diseñador". ¡Ya no es excusa! Aprende a crear posts profesionales simplemente arrastrando y soltando elementos.</p>
+                        </div>
+                        <div class="w-full md:w-1/3 bg-white/5 rounded-xl p-4 border border-dashed border-white/20 text-center font-bold text-xs text-gray-500">PROYECTO: TU PRIMER POST</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cursos Grupales -->
+    <section id="cursos" class="py-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <span class="text-school-secondary font-bold text-sm uppercase mb-2 block">Modalidad Estrella</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-white">Aprende en Grupo y en Vivo 🔴</h2>
+                <p class="text-gray-400 mt-4 text-lg">Nada de videos grabados aburridos. Aquí preguntas y te respondemos al momento.</p>
+            </div>
+            <div class="bg-school-card border border-school-primary/30 rounded-3xl overflow-hidden shadow-2xl max-w-4xl mx-auto flex flex-col md:flex-row">
+                <div class="md:w-2/5 relative h-64 md:h-auto">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80&w=800" class="absolute inset-0 w-full h-full object-cover" alt="Clase">
+                    <div class="absolute top-4 left-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full animate-pulse">EN VIVO</div>
+                </div>
+                <div class="p-8 md:p-10 md:w-3/5">
+                    <h3 class="text-3xl font-bold mb-4 text-white">Bootcamp Intensivo</h3>
+                    <p class="text-gray-400 mb-6 leading-relaxed"><b>2 semanas</b> prácticas donde saldrás con tus campañas listas, WhatsApp configurado y tus primeros videos editados.</p>
+                    <div class="space-y-3 mb-8">
+                        <div class="flex items-center gap-3 text-sm text-gray-300"><i class="ph ph-users text-school-accent text-xl"></i> Grupo pequeño (Máx 10 personas)</div>
+                        <div class="flex items-center gap-3 text-sm text-gray-300"><i class="ph ph-monitor-play text-school-accent text-xl"></i> Clases vía Zoom (Quedan grabadas)</div>
+                        <div class="flex items-center gap-3 text-sm text-gray-300"><i class="ph ph-chat-circle-dots text-school-accent text-xl"></i> Soporte por WhatsApp diario</div>
+                    </div>
+                    <div class="flex items-center justify-between mt-auto">
+                        <div>
+                            <p class="text-gray-500 text-xs uppercase font-bold">Inversión única</p>
+                            <p class="text-3xl font-bold text-white">$1,500 <span class="text-sm font-normal text-gray-400">MXN</span></p>
+                        </div>
+                        <a href="https://wa.me/525639486727" target="_blank" class="btn-action px-8 py-3 rounded-xl text-white font-bold shadow-lg">Apartar Lugar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 text-center text-sm text-gray-400 flex items-center justify-center gap-2">
+                <i class="ph ph-shield-check text-green-500 text-xl"></i> Garantía "Cero Tecnicismos": Si usamos una palabra que no entiendes, te invitamos el café.
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Completo -->
+    <footer id="contacto" class="bg-[#0f172a] border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left mb-12">
+            <div>
+                <span class="font-bold text-2xl text-white block mb-4">REAS<span class="text-school-secondary">.School</span></span>
+                <p class="text-gray-400 text-sm leading-relaxed">La escuela donde se vale preguntar "¿qué es un hashtag?" sin miedo.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Cursos Rápidos</h4>
+                <ul class="space-y-2 text-sm text-gray-500">
+                    <li><a href="#" class="hover:text-school-secondary">Taller de CapCut</a></li>
+                    <li><a href="#" class="hover:text-school-secondary">Canva para No-Diseñadores</a></li>
+                    <li><a href="#" class="hover:text-school-secondary">Publicidad en Instagram</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Hablemos</h4>
+                <p class="text-gray-500 text-sm mb-4">¿Tienes dudas? Mándanos un Whats.</p>
+                <a href="https://wa.me/525639486727" target="_blank" class="inline-flex items-center gap-2 text-green-400 font-bold hover:text-green-300 transition-colors text-lg">
+                    <i class="ph ph-whatsapp-logo text-2xl"></i> +52 56 3948 6727
+                </a>
+            </div>
+        </div>
+        <div class="border-t border-white/5 pt-8 text-center text-xs text-gray-600">
+            © 2024 Reas Marketing. Hecho con ❤️ para emprendedores.
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() { document.getElementById('mobile-menu').classList.toggle('hidden'); }
+    </script>
+</body>
+</html>
